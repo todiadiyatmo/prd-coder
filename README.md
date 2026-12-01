@@ -1,5 +1,8 @@
 # PRD Implementor
 
+> [!WARNING]
+> **Deprecated:** This repository has been replaced by [todiadiyatmo/agent-loop](https://github.com/todiadiyatmo/agent-loop) (`git@github.com:todiadiyatmo/agent-loop.git`). Please use `agent-loop` for active development and updates.
+
 A persistent, session-based agent for Claude Code and Codex that turns Product Requirements Documents into executed code through structured planning and iterative execution.
 
 ## The Problem
